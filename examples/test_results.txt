@@ -1,0 +1,26 @@
+Validation environment: 3.12.14 on Linux
+test_bad_addresses_are_rejected (test_investigator.InvestigatorTests.test_bad_addresses_are_rejected) ... ok
+test_bad_dates_are_rejected (test_investigator.InvestigatorTests.test_bad_dates_are_rejected) ... ok
+test_bad_ports_and_byte_counts_are_rejected (test_investigator.InvestigatorTests.test_bad_ports_and_byte_counts_are_rejected) ... ok
+test_bad_settings (test_investigator.InvestigatorTests.test_bad_settings) ... ok
+test_distinct_ports_are_not_repeated_events (test_investigator.InvestigatorTests.test_distinct_ports_are_not_repeated_events) ... ok
+test_empty_inputs_have_warnings_and_saved_headers (test_investigator.InvestigatorTests.test_empty_inputs_have_warnings_and_saved_headers) ... ok
+test_failed_logins_and_account_lock_trigger_high_priority (test_investigator.InvestigatorTests.test_failed_logins_and_account_lock_trigger_high_priority) ... ok
+test_good_records_survive_bad_lines (test_investigator.InvestigatorTests.test_good_records_survive_bad_lines) ... ok
+test_invalid_output_path_has_clear_error (test_investigator.InvestigatorTests.test_invalid_output_path_has_clear_error) ... ok
+test_invalid_utf8_is_reported (test_investigator.InvestigatorTests.test_invalid_utf8_is_reported) ... ok
+test_missing_duplicate_and_extra_fields_are_rejected (test_investigator.InvestigatorTests.test_missing_duplicate_and_extra_fields_are_rejected) ... ok
+test_missing_input_has_clear_error (test_investigator.InvestigatorTests.test_missing_input_has_clear_error) ... ok
+test_priority_boundaries_and_watchlist_alone (test_investigator.InvestigatorTests.test_priority_boundaries_and_watchlist_alone) ... ok
+test_rank_ties_are_deterministic (test_investigator.InvestigatorTests.test_rank_ties_are_deterministic) ... ok
+test_small_case_has_hand_calculated_totals (test_investigator.InvestigatorTests.test_small_case_has_hand_calculated_totals) ... ok
+test_supplied_dataset_and_saved_outputs (test_investigator.InvestigatorTests.test_supplied_dataset_and_saved_outputs) ... ok
+test_unknown_event_and_protocol_are_rejected (test_investigator.InvestigatorTests.test_unknown_event_and_protocol_are_rejected) ... ok
+test_unreadable_input_is_reported (test_investigator.InvestigatorTests.test_unreadable_input_is_reported) ... ok
+test_valid_records_and_field_order (test_investigator.InvestigatorTests.test_valid_records_and_field_order) ... ok
+test_watchlist_validation_and_deduplication (test_investigator.InvestigatorTests.test_watchlist_validation_and_deduplication) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.041s
+
+OK

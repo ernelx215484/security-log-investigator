@@ -1,0 +1,13 @@
+file,line,reason,text
+firewall.log,308,Invalid key=value field: src=,2026-10-13 09:44:11 BLOCKED src= dst=10.0.0.8 proto=TCP port=22
+firewall.log,487,Invalid key=value field: dst=,2026-10-14 11:00:00 ALLOWED src=192.168.1.24 dst= proto=TCP port=443 bytes=500
+firewall.log,623,Unsupported firewall event type: UNKNOWN,2026-10-15 12:00:00 UNKNOWN src=192.168.1.14 dst=10.0.0.9 proto=TCP port=9999 bytes=123
+firewall.log,633,Expected 4 octets in 'not_an_ip',2026-10-15 13:22:11 BLOCKED src=not_an_ip dst=10.0.0.9 proto=TCP port=22 bytes=0
+firewall.log,754,port must be a non-negative whole number.,2026-10-16 08:00:00 ALLOWED src=192.168.1.12 dst=10.0.0.8 proto=TCP port=notaport bytes=250
+firewall.log,898,"Expected a timestamp, event type and key=value fields.",MALFORMED LINE - missing timestamp and fields
+firewall.log,899,"Expected a timestamp, event type and key=value fields.",2026-10-14 BADTIME BLOCKED src=203.0.113.41 dst=10.0.0.9 proto=TCP port=80 bytes=0
+authentication.log,249,Invalid key=value field: user=,2026-10-14 09:00:00 LOGIN_FAILED user= src=198.51.100.88 host=web01 method=password
+authentication.log,424,Expected 4 octets in 'not_an_ip',2026-10-16 10:00:00 LOGIN_FAILED user=admin src=not_an_ip host=vpn01 method=password
+authentication.log,432,Unsupported authentication event type: UNKNOWN,2026-10-16 11:30:00 UNKNOWN user=bob src=192.168.1.22 host=app01 method=password
+authentication.log,518,"Expected a timestamp, event type and key=value fields.",MALFORMED AUTH LINE
+authentication.log,519,"Expected a timestamp, event type and key=value fields.",2026-10-15 BADTIME LOGIN_SUCCESS user=alice src=192.168.1.20 host=web01 method=sso
