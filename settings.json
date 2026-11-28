@@ -1,0 +1,5 @@
+{
+  "blocked_event_threshold": 20,
+  "failed_login_threshold": 10,
+  "distinct_port_threshold": 5
+}
